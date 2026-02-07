@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Phay But Hut Tai",
+  "version": "1.0",
+  "permissions": ["activeTab"],
+  "content_scripts": [{
+    "matches": ["https://www.facebook.com/*"],
+    "js": ["content.js"]
+  }]
+}

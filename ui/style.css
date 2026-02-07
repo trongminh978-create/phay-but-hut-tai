@@ -1,0 +1,8 @@
+body { font-family: Arial; background:#fff0f6; }
+h1 { color:#ff4d88; }
+table { width:100%; border-collapse: collapse; }
+th, td { border:1px solid #ddd; padding:8px; text-align:center; }
+img { border-radius:50%; }
+.HOT { color:red; font-weight:bold; }
+.WARM { color:orange; }
+.COLD { color:gray; }
